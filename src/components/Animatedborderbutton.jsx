@@ -1,5 +1,4 @@
 import { Download } from "lucide-react";
-
 export const AnimatedBorderButton = ({ children, ...props }) => {
   return (
     <button
@@ -31,7 +30,7 @@ export const AnimatedBorderButton = ({ children, ...props }) => {
           className="animated-border-path"
         />
       </svg>
-      <span className="relative z-10 flex items-center justify-center gap-2">
+      <span className="relative z-10 flex items-center justify-center gap-3">
         {children}
       </span>
     </button>

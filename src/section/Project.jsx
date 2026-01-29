@@ -1,5 +1,5 @@
 import { ArrowUpRight, Github } from "lucide-react";
-import { AnimatedBorderButton } from "@/components/AnimatedBorderButton.jsx";
+import { AnimatedBorderButton } from "@/components/Animatedborderbutton.jsx";
 const projects = [
   {
     title: "Project Management Backend API",

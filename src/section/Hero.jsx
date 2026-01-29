@@ -8,7 +8,7 @@ import {
   Download,
   Code,
 } from "lucide-react";
-import { AnimatedBorderButton } from "../components/Animatedborderbutton";
+import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 const skills = [
   "React",
   "Next.js",

@@ -1,4 +1,4 @@
-import { Button } from "../components/Button";
+import { Button } from "@/components/Button";
 import {
   ArrowRight,
   ChevronDown,
@@ -8,7 +8,7 @@ import {
   Download,
   Code,
 } from "lucide-react";
-import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
+import { AnimatedBorderButton } from "@/components/AnimatedBorderButton.jsx";
 const skills = [
   "React",
   "Next.js",
@@ -132,12 +132,12 @@ export const Hero = () => {
             </div>
           </div>
           {/* Right Column - Profile Image */}
-          <div className="relatice animate-fade-in animation-delay-300">
+          <div className="relative animate-fade-in animation-delay-300">
             {/* Profile Image */}
             <div className="relative max-w-md mx-auto">
               <div
                 className="absolute inset-0 
-              rounded-3xl bg-gradient-to-br 
+              rounded-3xl bg-linear-to-br 
               from-primary/30 via-transparent 
               to-primary/10 blur-2xl animate-pulse"
               />
@@ -145,7 +145,7 @@ export const Hero = () => {
                 <img
                   src="/profile-photo.jpg"
                   alt="Pedro Machado"
-                  className="w-full aspect-[4/5] object-cover rounded-2xl"
+                  className="w-full aspect-4/5 object-cover rounded-2xl"
                 />
 
                 {/* Floating Badge */}

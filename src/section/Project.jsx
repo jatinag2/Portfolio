@@ -2,12 +2,31 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/Animatedborderbutton.jsx";
 const projects = [
   {
+    title: "InterviewGenie -AI Mock Interview & Placement Platform ",
+    description:
+      "Built a scalable AI-driven interview preparation platform using REST APIs and MongoDB, integrating Google Gemini API with prompt engineering to generate technical and behavioral interview questions, provide resume-based analysis, match scoring, and personalized skill-gap feedback.",
+    image: "/projects/interviewgenie.png",
+    tags: [
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "React",
+      "Tailwind CSS",
+      "Google Gemini API",
+      "AI Interview System",
+      "Prompt Engineering",
+      "REST API",
+      "JWT Authentication",
+    ],
+    link: "https://interview-ai-frontend-eight.vercel.app/",
+    github: "https://github.com/jatinag2/interview-ai-backend",
+  },
+  {
     title: "Project Management Backend API",
     description:
       "A collaborative workspace for teams with creating project ,task tracking, and integrations.",
     image: "/projects/projectmanagement.png",
     tags: ["Rest API", "Javascript", "NodeJS", "JWT", "MongoDB Atlas"],
-    link: "#",
     github: "https://github.com/jatinag2/project-management-backend",
   },
   {
@@ -16,8 +35,25 @@ const projects = [
       "A full-stack hospital management system that streamlines healthcare operations from patient registration to medical record management. Features include appointment scheduling, prescription handling, patient and staff management, and real-time medical data tracking. Built with a robust backend API and a responsive frontend interface, ensuring secure, efficient, and seamless interaction across hospital departments.",
     image: "/projects/hospitalmanagement.png",
     tags: ["Node.js", "React", "MongoDB", "Tailwind", "Rest API", "Javascript"],
-    link: "#",
     github: "https://github.com/jatinag2/Docify",
+  },
+
+  {
+    title: "TrackFlow – Real-Time Device Tracking System",
+    description:
+      "Built a real-time device tracking system using GPS and Socket.IO to monitor live device locations with instant updates, interactive maps, route visualization, and secure user authentication. Developed scalable REST APIs for efficient real-time communication and device tracking.",
+    image: "/projects/realtime_device_track.png",
+    tags: [
+      "Real-Time Tracking",
+      "GPS Tracking",
+      "Socket.IO",
+      "Node.js",
+      "Express.js",
+      "React",
+      "REST API",
+      "JWT Authentication",
+    ],
+    github: "https://github.com/jatinag2/realtime_device_track",
   },
 ];
 
@@ -68,12 +104,14 @@ export const Project = () => {
                 />
                 {/* Overlay Links */}
                 <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <a
-                    href={project.link}
-                    className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
-                  >
-                    <ArrowUpRight className="w-5 h-5" />
-                  </a>
+                  {project.link && (
+                    <a
+                      href={project.link}
+                      className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
+                    >
+                      <ArrowUpRight className="w-5 h-5" />
+                    </a>
+                  )}
                   <a
                     href={project.github}
                     className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"

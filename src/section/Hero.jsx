@@ -101,10 +101,10 @@ export const Hero = () => {
               >
                 Contact Me <ArrowRight className="w-5 h-5" />
               </Button>
-              <AnimatedBorderButton>
+              {/* <AnimatedBorderButton>
                 <Download className="w-5 h-5" />
                 Download CV
-              </AnimatedBorderButton>
+              </AnimatedBorderButton> */}
             </div>
 
             {/* Social Links */}

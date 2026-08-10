@@ -2,6 +2,25 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/Animatedborderbutton.jsx";
 const projects = [
   {
+    title: "Servora – Microservices-Based Service Booking Platform",
+    description:
+      "Developed a scalable full-stack service booking platform using a microservices architecture with React, Node.js, Express, and MongoDB. Implemented JWT authentication, OTP-based signup with Redis caching, asynchronous email processing via RabbitMQ, API Gateway routing, and containerized services with Docker for improved scalability and reliability.",
+    image: "/projects/servora.png",
+    tags: [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Redis",
+      "RabbitMQ",
+      "Docker",
+      "JWT",
+      "Microservices",
+      "API Gateway",
+    ],
+    github: "https://github.com/jatinag2/Servora",
+  },
+  {
     title: "InterviewGenie -AI Mock Interview & Placement Platform ",
     description:
       "Built a scalable AI-driven interview preparation platform using REST APIs and MongoDB, integrating Google Gemini API with prompt engineering to generate technical and behavioral interview questions, provide resume-based analysis, match scoring, and personalized skill-gap feedback.",
@@ -54,6 +73,39 @@ const projects = [
       "JWT Authentication",
     ],
     github: "https://github.com/jatinag2/realtime_device_track",
+  },
+  {
+    title: "Adaptive RAG Pipeline – Self-Correcting AI Agent",
+    description:
+      "Built a self-correcting Retrieval-Augmented Generation system using LangGraph and Google Gemini with a cyclic state graph for intelligent query routing, context-aware document grading, automated query rewriting, and hallucination detection via ChromaDB vector store.",
+    image: "/projects/adaptive_rag.png",
+    tags: [
+      "RAG",
+      "LangGraph",
+      "LangChain",
+      "Google Gemini",
+      "ChromaDB",
+      "Vector Database",
+      "Python",
+      "Prompt Engineering",
+    ],
+    github: "https://github.com/jatinag2/Adaptive-RAG",
+  },
+  {
+    title: "GPT Decoder-Only Transformer – Built from Scratch",
+    description:
+      "Implemented a character-level GPT-style decoder-only Transformer from scratch in PyTorch with multi-head causal self-attention, positional embeddings, LayerNorm, and residual connections. Trained a 3.26M-parameter model on Tiny Shakespeare using AdamW with mixed-precision training (AMP).",
+    image: "/projects/gpt_decoder.png",
+    tags: [
+      "PyTorch",
+      "Transformers",
+      "Deep Learning",
+      "NLP",
+      "Self-Attention",
+      "Language Model",
+      "Python",
+    ],
+    github: "https://github.com/jatinag2/gpt-decoder-only",
   },
 ];
 

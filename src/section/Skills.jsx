@@ -35,9 +35,10 @@ export const Skills = () => {
     },
 
     // AI / RAG
+    // AI / RAG
     { name: "RAG", icon: <FaBrain className="w-6 h-6" /> },
     { name: "LangChain", icon: <FaCode className="w-6 h-6" /> },
-    { name: "LangGraph", icon: <FaProjectDiagram className="w-6 h-6" /> },
+    { name: "LangGraph", icon: <FaCode className="w-6 h-6" /> },
     { name: "ChromaDB", icon: <FaDatabase className="w-6 h-6" /> },
   ];
 

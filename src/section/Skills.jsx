@@ -16,9 +16,13 @@ import {
 export const Skills = () => {
   const skills = [
     { name: "JavaScript", icon: <FaJs className="w-6 h-6" /> },
+    { name: "C++", icon: <FaCode className="w-6 h-6" /> },
+    { name: "Python", icon: <FaPython className="w-6 h-6" /> },
     { name: "Node.js", icon: <FaNodeJs className="w-6 h-6" /> },
     { name: "React", icon: <FaReact className="w-6 h-6" /> },
     { name: "MongoDB", icon: <FaDatabase className="w-6 h-6" /> },
+    { name: "Redis", icon: <FaDatabase className="w-6 h-6" /> },
+    { name: "RabbitMQ", icon: <FaServer className="w-6 h-6" /> },
     { name: "CI/CD", icon: <FaTools className="w-6 h-6" /> },
     { name: "Tailwind CSS", icon: <FaCss3Alt className="w-6 h-6" /> },
     { name: "RESTful APIs", icon: <FaServer className="w-6 h-6" /> },
@@ -29,7 +33,12 @@ export const Skills = () => {
       name: "Data Structures & Algorithms (DSA)",
       icon: <FaBrain className="w-6 h-6" />,
     },
-    { name: "Python", icon: <FaPython className="w-6 h-6" /> },
+
+    // AI / RAG
+    { name: "RAG", icon: <FaBrain className="w-6 h-6" /> },
+    { name: "LangChain", icon: <FaCode className="w-6 h-6" /> },
+    { name: "LangGraph", icon: <FaProjectDiagram className="w-6 h-6" /> },
+    { name: "ChromaDB", icon: <FaDatabase className="w-6 h-6" /> },
   ];
 
   return (
